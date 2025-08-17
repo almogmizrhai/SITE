@@ -1,0 +1,17 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    font-family: playfair, serif;
+    color: var(--clr-primary-base);
+    line-height: 1.7142857; /* 24px */
+}
+
+body{
+    font-size: 0.875rem; /* 14px */
+}
+
+img{
+    width: 100%;
+}
