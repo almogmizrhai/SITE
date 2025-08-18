@@ -1,0 +1,10 @@
+.card .card-image{
+    margin-bottom: 20px;
+}
+
+.card .card-tag{
+    color: var(--clr-secondary-1);
+    font-family: ubuntu, sens-serif;
+    text-transform: uppercase;
+    margin-bottom: 1rem; /* 16px */
+}

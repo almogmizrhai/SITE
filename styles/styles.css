@@ -12,6 +12,11 @@
 /* COMPONENTS */
 @import url('basics/components/main-header.css');
 @import url('basics/components/main-logo.css');
+@import url('basics/components/main-nav.css');
+@import url('basics/components/card.css');
+@import url('basics/components/newsletter.css');
+@import url('basics/components/footer.css');
+@import url('basics/components/main-screen.css');
 
 /* MG */
 @import url('basics/setup/mq.css');

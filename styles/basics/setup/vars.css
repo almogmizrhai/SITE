@@ -2,4 +2,11 @@
     /* pallet */
     --clr-primary-base: #4f4e4e;
     --clr-primary-1: #000;
+    --clr-primary-2: #f0f0f0;
+    --clr-secondary-1: #b4ad9e;
+
+    /* mq */
+    --s: 600px;
+    --m: 900px;
+    --l: 1200px;
 }

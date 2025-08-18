@@ -7,59 +7,80 @@
     <link rel="stylesheet" href="styles\styles.css">
 </head>
 <body class="root main-layout">
+
+    <div class="main-screen" onclick="toggleMenu()"></div>
+
     <header class="main-header flex align-center space-between">
         <div class="logo">Minimo</div>
         <nav class="main-nav">
-            <ul>
+            <ul class="flex clean-list">
                 <li><a href="#">Lifestyle</a></li>
                 <li><a href="#">Photodiary</a></li>
                 <li><a href="#">Music</a></li>
                 <li><a href="#">Travel</a></li>
             </ul>
         </nav>
+
+        <button class="btn-toggle-menu" type="button" onclick="toggleMenu()">≡</button>
     </header>
 
-    <main class="main-content">
+    <main class="main-content card-layout">
         <div class="card">
             <img class="card-image" src="img\001.jpg" alt="Description of image">
             <div class="card-tag">Lifestyle</div>
             <h2 class="card-title">Title of the Post</h2>
-            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <p class="card-text">Lorem ipsum dolor sit amet, <a href="#">link for example</a> consectetur adipiscing elit.</p>
         </div>
         <div class="card">
             <img class="card-image" src="img\002.jpg" alt="Description of image">
             <div class="card-tag">Photodiary</div>
             <h2 class="card-title">Title of the Post</h2>
-            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <p class="card-text"> ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est
+                    laborum.
+                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                    pariatur...
+                </p>
         </div>
         <div class="card">
             <img class="card-image" src="img\003.jpg" alt="Description of image">
             <div class="card-tag">Photodiary</div>
             <h2 class="card-title">Title of the Post</h2>
-            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <p class="card-text"> ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est
+                    laborum.
+                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                    pariatur...
+                </p>
         </div>
         <div class="card">
             <img class="card-image" src="img\004.jpg" alt="Description of image">
             <div class="card-tag">Music</div>
             <h2 class="card-title">Title of the Post</h2>
-            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <p class="card-text"> ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est
+                    laborum.
+                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                    pariatur...
+                </p>
         </div>
         <div class="card">
             <img class="card-image" src="img\005.jpg" alt="Description of image">
             <div class="card-tag">Travel</div>
             <h2 class="card-title">Title of the Post</h2>
-            <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <p class="card-text"> ea commo doconsequat, sunt in culpa qui officia deserunt mollit anim id est
+                    laborum.
+                    Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                    pariatur...
+                </p>
         </div>
     </main>
 
     <section class="newsletter main-layout">
-        <h2 class="newsletter-title">Subscribe to our Newsletter</h2>
+        <h2 class="newsletter-title">Subscribe to our Newsletter!</h2>
         <input type="email" class="newsletter-input" placeholder="Enter your email">
     </section>
 
-    <footer class="main-footer">
+    <footer class="main-footer flex space-between align-center">
         <small>&copy; 2023 Minimo. All rights reserved.</small>
-        <ul class="footer-sociallinks">
+        <ul class="footer-sociallinks flex clean-list">
             <li><a href="#">facebook</a></li>
             <li><a href="#">Instagram</a></li>
             <li><a href="#">Twitter</a></li>
